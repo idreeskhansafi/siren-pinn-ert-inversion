@@ -11,11 +11,7 @@ finite-element ERT solver of [pyGIMLi](https://www.pygimli.org/), which
 is used inside the PINN loss to compute the data misfit at every
 iteration.
 
-This repository accompanies the manuscript submitted to
-**Computers & Geosciences**. It contains one config-driven implementation
-of the algorithm. The paper applies the method to four ERT profiles; the
-same code reproduces each profile by changing the input file in the YAML
-configuration.
+
 
 ---
 
